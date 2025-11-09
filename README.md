@@ -13,7 +13,7 @@ I don’t really do “perfect.” I tinker, I experiment, I fix mistakes, and I
  * 🔥 Consistency: Spending time every day coding, testing, and improving.
 
 
-## Tech Stack 🧰
+## Tech Stack 🛠️
 
 These are just the tools I use right now. Good development isn’t about using what you already know — it’s about figuring out what you need to learn to get the job done. Every project is different, and I approach each one by trying things out, experimenting, and seeing what works.
 
