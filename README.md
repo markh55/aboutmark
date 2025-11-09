@@ -9,7 +9,7 @@ I don’t really do “perfect.” I tinker, I experiment, I fix mistakes, and I
 
  * 🧩 Problem Solving: Breaking down issues and finding solutions that actually work.
  * 🐞 Debugging: Tracing errors and understanding how systems behave.
- * ⚡ Learning New Tools: Quickly picking up frameworks or concepts needed for a project.
+ * ⚡ Learning New Tools: Quickly picking up frameworks or concepts needed.
  * 🔥 Consistency: Spending time every day coding, testing, and improving.
 
 
