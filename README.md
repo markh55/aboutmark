@@ -46,6 +46,6 @@ My current project is a ticket system that connects to email accounts and provid
 
 Frontend: React.js, JavaScript, HTML, CSS
 
-Backend: Python
+Backend: Python, Django
 
 Other Tools: Git, VS Code
