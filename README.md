@@ -37,15 +37,3 @@ These are just the tools I use right now. Good development isn’t about using w
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 
-
-## Current Project 📜
-
-My current project is a ticket system that connects to email accounts and provides a fully working dashboard. It shows how many open (unread) emails there are and how many have been resolved (closed). This project is aimed at small startups that need a simple way to manage and streamline their customer support system.
-
-### Tech Stack & Tools I’m Using:
-
-Frontend: React.js, JavaScript, HTML, CSS
-
-Backend: Python, Django
-
-Other Tools: Git, VS Code
